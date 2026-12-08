@@ -76,7 +76,7 @@ per channel (green forward, yellow reverse, red brake).
   ],
   "dependencies": {
     "chip-moduleLN298": "github:DarwinWasWrong/wokwi-LN298module-chip@3.0.0",
-    "chip-motor": "github:DarwinWasWrong/wokwi-motor-chip@2.1.0"
+    "chip-motor": "github:DarwinWasWrong/wokwi-motor-chip@2.2.0"
   }
 }
 ```
