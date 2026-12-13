@@ -90,3 +90,9 @@ per channel (green forward, yellow reverse, red brake).
 - Board picture (100 x 70) with live header pins, level bars and LEDs.
 - Fix: going from brake to coast no longer drives the motor in reverse at
   full voltage for a moment.
+
+### Credits
+
+Original chip by Darwin WasWrong. The 3.0.0 changes (EN jumpers, the board
+picture and the brake/coast fix) were made by Claude (Anthropic's AI model,
+using Claude Code), working with Darwin WasWrong.
